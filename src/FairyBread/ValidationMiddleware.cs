@@ -18,7 +18,7 @@ internal class ValidationMiddleware
 
     public async Task InvokeAsync(IMiddlewareContext context)
     {
-        var arguments = context.Selection.Field.Arguments;
+        var arguments = context.Selection.Field.Arguments.AsEnumerable();
 
         var invalidResults = new List<ArgumentValidationResult>();
 

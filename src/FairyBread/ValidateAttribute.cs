@@ -1,4 +1,4 @@
-﻿namespace FairyBread;
+namespace FairyBread;
 
 /// <summary>
 /// Instructs FairyBread to add the given validator/s for the annotated argument.
@@ -16,9 +16,9 @@ public class ValidateAttribute : ArgumentDescriptorAttribute
     protected override void OnConfigure(
         IDescriptorContext context,
         IArgumentDescriptor descriptor,
-        ParameterInfo parameter)
+        ParameterInfo? parameter)
     {
-        if (parameter.GetCustomAttribute<ValidateAttribute>() is not ValidateAttribute attr)
+        if (parameter?.GetCustomAttribute<ValidateAttribute>() is not ValidateAttribute attr)
         {
             return;
         }
@@ -46,21 +46,20 @@ public static class ValidateArgumentDescriptorExtensions
         this IArgumentDescriptor descriptor,
         params Type[] validatorTypes)
     {
-        descriptor.Extend().OnBeforeNaming((completionContext, argDef) =>
+        descriptor.Extend().OnBeforeNaming((completionContext, argConfig) =>
         {
-            if (!argDef.ContextData.TryGetValue(WellKnownContextData.ExplicitValidatorTypes, out var explicitValidatorTypesRaw) ||
-                explicitValidatorTypesRaw is not List<Type> explicitValidatorTypes)
+            var feature = argConfig.Features.GetOrSet<FairyBreadFieldFeature>();
+            if (feature.ExplicitValidatorTypes is null)
             {
-                argDef.ContextData[WellKnownContextData.ExplicitValidatorTypes]
-                    = new List<Type>(validatorTypes.Distinct());
+                feature.ExplicitValidatorTypes = new List<Type>(validatorTypes.Distinct());
                 return;
             }
 
             foreach (var validatorType in validatorTypes)
             {
-                if (!explicitValidatorTypes.Contains(validatorType))
+                if (!feature.ExplicitValidatorTypes.Contains(validatorType))
                 {
-                    explicitValidatorTypes.Add(validatorType);
+                    feature.ExplicitValidatorTypes.Add(validatorType);
                 }
             }
         });

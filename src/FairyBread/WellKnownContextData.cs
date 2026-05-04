@@ -1,18 +1,12 @@
-﻿namespace FairyBread;
+namespace FairyBread;
 
-internal static class WellKnownContextData
+internal sealed class FairyBreadFieldFeature
 {
-    public const string Prefix = "FairyBread";
+    public bool DontValidate { get; set; }
 
-    public const string DontValidate =
-        Prefix + ".DontValidate";
+    public bool DontValidateImplicitly { get; set; }
 
-    public const string DontValidateImplicitly =
-        Prefix + ".DontValidateImplicitly";
+    public List<Type>? ExplicitValidatorTypes { get; set; }
 
-    public const string ExplicitValidatorTypes =
-        Prefix + ".ExplicitValidatorTypes";
-
-    public const string ValidatorDescriptors =
-        Prefix + ".Validators";
+    public IReadOnlyList<ValidatorDescriptor>? ValidatorDescriptors { get; set; }
 }

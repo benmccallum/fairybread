@@ -1,4 +1,4 @@
-﻿namespace FairyBread;
+namespace FairyBread;
 
 public interface IFairyBreadOptions
 {
@@ -14,5 +14,5 @@ public interface IFairyBreadOptions
     /// If it returns true, validation will occur on this argument at runtime, else it won't.
     /// The default implementation always returns <c>true</c>.
     /// </summary>
-    Func<ObjectTypeDefinition, ObjectFieldDefinition, ArgumentDefinition, bool> ShouldValidateArgument { get; set; }
+    Func<ObjectTypeConfiguration, ObjectFieldConfiguration, ArgumentConfiguration, bool> ShouldValidateArgument { get; set; }
 }

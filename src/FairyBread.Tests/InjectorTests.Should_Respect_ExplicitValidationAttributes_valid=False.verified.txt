@@ -1,267 +1,179 @@
 ﻿{
-  Errors: [
+  "errors": [
     {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: readWithExplicitValidation,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 3,
-          Column: 21
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "readWithExplicitValidation"
       ],
-      Extensions: {
-        argumentName: fooInt,
-        attemptedValue: -1,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: -1
-        },
-        severity: Error,
-        validatorName: PositiveIntValidator
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "fooInt",
+        "validatorName": "PositiveIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": -1,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": -1,
+          "PropertyPath": ""
+        }
       }
     },
     {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: readWithExplicitValidation,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 3,
-          Column: 21
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "readWithExplicitValidation"
       ],
-      Extensions: {
-        argumentName: barInt,
-        attemptedValue: -1,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: -1
-        },
-        severity: Error,
-        validatorName: PositiveIntValidator
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "barInt",
+        "validatorName": "PositiveIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": -1,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": -1,
+          "PropertyPath": ""
+        }
       }
     },
     {
-      Message: 'A' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: readWithExplicitValidation,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 3,
-          Column: 21
-        }
+      "message": "'A' must not be empty.",
+      "path": [
+        "readWithExplicitValidation"
       ],
-      Extensions: {
-        argumentName: fooInput,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: 'A' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: A,
-          PropertyValue: 0
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "fooInput",
+        "validatorName": "TestInputValidator",
+        "errorCode": "NotEmptyValidator",
+        "errorMessage": "'A' must not be empty.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": "A",
+          "PropertyValue": 0,
+          "PropertyPath": "A"
         },
-        propertyName: A,
-        severity: Error,
-        validatorName: TestInputValidator
+        "propertyName": "A"
       }
     },
     {
-      Message: 'B' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: readWithExplicitValidation,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 3,
-          Column: 21
-        }
+      "message": "'B' must not be empty.",
+      "path": [
+        "readWithExplicitValidation"
       ],
-      Extensions: {
-        argumentName: fooInput,
-        attemptedValue: false,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: 'B' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: B,
-          PropertyValue: false
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "fooInput",
+        "validatorName": "TestInputValidator",
+        "errorCode": "NotEmptyValidator",
+        "errorMessage": "'B' must not be empty.",
+        "attemptedValue": false,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": "B",
+          "PropertyValue": false,
+          "PropertyPath": "B"
         },
-        propertyName: B,
-        severity: Error,
-        validatorName: TestInputValidator
+        "propertyName": "B"
       }
     },
     {
-      Message: Explicit validator error msg.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: readWithExplicitValidation,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 3,
-          Column: 21
-        }
+      "message": "Explicit validator error msg.",
+      "path": [
+        "readWithExplicitValidation"
       ],
-      Extensions: {
-        argumentName: fooInput,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: Explicit validator error msg.,
-        formattedMessagePlaceholderValues: {
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: A,
-          PropertyValue: 0
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "fooInput",
+        "validatorName": "TestInputExplicitValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "Explicit validator error msg.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": "A",
+          "PropertyValue": 0,
+          "PropertyPath": "A"
         },
-        propertyName: A,
-        severity: Error,
-        validatorName: TestInputExplicitValidator
+        "propertyName": "A"
       }
     },
     {
-      Message: Explicit validator error msg.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: readWithExplicitValidation,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 3,
-          Column: 21
-        }
+      "message": "Explicit validator error msg.",
+      "path": [
+        "readWithExplicitValidation"
       ],
-      Extensions: {
-        argumentName: barInput,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: Explicit validator error msg.,
-        formattedMessagePlaceholderValues: {
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: A,
-          PropertyValue: 0
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "barInput",
+        "validatorName": "TestInputExplicitValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "Explicit validator error msg.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": "A",
+          "PropertyValue": 0,
+          "PropertyPath": "A"
         },
-        propertyName: A,
-        severity: Error,
-        validatorName: TestInputExplicitValidator
+        "propertyName": "A"
       }
     },
     {
-      Message: 'A' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: readWithExplicitValidation,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 3,
-          Column: 21
-        }
+      "message": "'A' must not be empty.",
+      "path": [
+        "readWithExplicitValidation"
       ],
-      Extensions: {
-        argumentName: dblInput,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: 'A' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: A,
-          PropertyValue: 0
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "dblInput",
+        "validatorName": "TestInputValidator",
+        "errorCode": "NotEmptyValidator",
+        "errorMessage": "'A' must not be empty.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": "A",
+          "PropertyValue": 0,
+          "PropertyPath": "A"
         },
-        propertyName: A,
-        severity: Error,
-        validatorName: TestInputValidator
+        "propertyName": "A"
       }
     },
     {
-      Message: 'B' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: readWithExplicitValidation,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 3,
-          Column: 21
-        }
+      "message": "'B' must not be empty.",
+      "path": [
+        "readWithExplicitValidation"
       ],
-      Extensions: {
-        argumentName: dblInput,
-        attemptedValue: false,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: 'B' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: B,
-          PropertyValue: false
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "dblInput",
+        "validatorName": "TestInputValidator",
+        "errorCode": "NotEmptyValidator",
+        "errorMessage": "'B' must not be empty.",
+        "attemptedValue": false,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": "B",
+          "PropertyValue": false,
+          "PropertyPath": "B"
         },
-        propertyName: B,
-        severity: Error,
-        validatorName: TestInputValidator
+        "propertyName": "B"
       }
     }
   ],
-  IsDataSet: true
+  "data": null
 }

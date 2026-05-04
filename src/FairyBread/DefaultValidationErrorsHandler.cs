@@ -17,7 +17,7 @@ public class DefaultValidationErrorsHandler : IValidationErrorsHandler
         }
     }
 
-    protected virtual IErrorBuilder CreateErrorBuilder(
+    protected virtual ErrorBuilder CreateErrorBuilder(
         IMiddlewareContext context,
         string argumentName,
         IValidator validator,

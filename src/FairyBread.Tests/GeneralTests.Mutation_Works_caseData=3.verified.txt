@@ -1,37 +1,26 @@
 ﻿{
-  Errors: [
+  "errors": [
     {
-      Message: The specified condition was not met for 'Email Address'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: write,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 12
-        }
+      "message": "The specified condition was not met for 'Email Address'.",
+      "path": [
+        "write"
       ],
-      Extensions: {
-        argumentName: bar,
-        attemptedValue: -1,
-        code: FairyBread_ValidationError,
-        errorCode: AsyncPredicateValidator,
-        errorMessage: The specified condition was not met for 'Email Address'.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: Email Address,
-          PropertyValue: -1
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "bar",
+        "validatorName": "BarInputDtoAsyncValidator",
+        "errorCode": "AsyncPredicateValidator",
+        "errorMessage": "The specified condition was not met for 'Email Address'.",
+        "attemptedValue": "-1",
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": "Email Address",
+          "PropertyValue": "-1",
+          "PropertyPath": "EmailAddress"
         },
-        propertyName: EmailAddress,
-        severity: Error,
-        validatorName: BarInputDtoAsyncValidator
+        "propertyName": "EmailAddress"
       }
     }
   ],
-  IsDataSet: true
+  "data": null
 }

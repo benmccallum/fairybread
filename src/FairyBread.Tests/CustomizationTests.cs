@@ -29,18 +29,18 @@ public class CustomizationTests
         });
 
         // Act
-        var result = await executor.ExecuteAsync(Query) as IOperationResult;
+        var result = await executor.ExecuteAsync(Query) as IExecutionResult;
 
         // Assert
         Assert.NotNull(result);
-        Assert.NotNull(result!.Errors);
-        Assert.NotEmpty(result.Errors);
-        Assert.True(result.Errors!.All(e => e.Message == "lol"));
+        Assert.NotNull(result!.ExpectOperationResult().Errors);
+        Assert.NotEmpty(result.ExpectOperationResult().Errors);
+        Assert.True(result.ExpectOperationResult().Errors!.All(e => e.Message == "lol"));
     }
 
     public class CustomValidationErrorsHandler : DefaultValidationErrorsHandler
     {
-        protected override IErrorBuilder CreateErrorBuilder(IMiddlewareContext context, string argName, IValidator val, ValidationFailure failure) =>
+        protected override ErrorBuilder CreateErrorBuilder(IMiddlewareContext context, string argName, IValidator val, ValidationFailure failure) =>
             base.CreateErrorBuilder(context, argName, val, failure)
                 .SetMessage("lol");
     }
@@ -66,9 +66,9 @@ public class CustomizationTests
         public CustomValidatorProvider(IServiceProvider serviceProvider, IFairyBreadOptions options)
             : base(null!) { }
 
-        public override IEnumerable<ResolvedValidator> GetValidators(IMiddlewareContext context, IInputField argument)
-            => argument.RuntimeType == typeof(FooInputDto)
-                ? (new ResolvedValidator[] { new ResolvedValidator(new CustomValidator()) })
+        public override IEnumerable<ResolvedValidator> GetValidators(IMiddlewareContext context, IInputValueDefinition argument)
+            => (argument as IRuntimeTypeProvider)?.RuntimeType == typeof(FooInputDto)
+                ? ([new ResolvedValidator(new CustomValidator())])
                 : base.GetValidators(context, argument);
     }
 

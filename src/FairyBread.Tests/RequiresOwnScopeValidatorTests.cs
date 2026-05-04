@@ -65,7 +65,7 @@ public class RequiresOwnScopeValidatorTests
         public AssertingScopageValidatorProvider(IValidatorRegistry validatorRegistry)
             : base(validatorRegistry) { }
 
-        public override IEnumerable<ResolvedValidator> GetValidators(IMiddlewareContext context, IInputField argument)
+        public override IEnumerable<ResolvedValidator> GetValidators(IMiddlewareContext context, IInputValueDefinition argument)
         {
             var validators = base.GetValidators(context, argument).ToList();
 
@@ -102,7 +102,7 @@ public class RequiresOwnScopeValidatorTests
         }
 
         public override IEnumerable<ResolvedValidator> GetValidators(
-            IMiddlewareContext context, IInputField argument)
+            IMiddlewareContext context, IInputValueDefinition argument)
         {
             yield return new ResolvedValidator(
                 new RequiresOwnScopeValidator(),

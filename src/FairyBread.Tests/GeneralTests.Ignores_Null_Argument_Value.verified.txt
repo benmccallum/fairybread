@@ -1,6 +1,5 @@
 ﻿{
-  Data: {
-    read: SomeInteger: 1, SomeString: hello; 
-  },
-  IsDataSet: true
+  "data": {
+    "read": "SomeInteger: 1, SomeString: hello; "
+  }
 }

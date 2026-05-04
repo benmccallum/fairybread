@@ -1,105 +1,72 @@
 ﻿{
-  Errors: [
+  "errors": [
     {
-      Message: 'Some Integer' must be equal to '1'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: write,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 12
-        }
+      "message": "'Some Integer' must be equal to '1'.",
+      "path": [
+        "write"
       ],
-      Extensions: {
-        argumentName: foo,
-        attemptedValue: -1,
-        code: FairyBread_ValidationError,
-        errorCode: EqualValidator,
-        errorMessage: 'Some Integer' must be equal to '1'.,
-        formattedMessagePlaceholderValues: {
-          ComparisonProperty: ,
-          ComparisonValue: 1,
-          PropertyName: Some Integer,
-          PropertyValue: -1
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "foo",
+        "validatorName": "FooInputDtoValidator",
+        "errorCode": "EqualValidator",
+        "errorMessage": "'Some Integer' must be equal to '1'.",
+        "attemptedValue": -1,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "ComparisonValue": 1,
+          "ComparisonProperty": "",
+          "PropertyName": "Some Integer",
+          "PropertyValue": -1,
+          "PropertyPath": "SomeInteger"
         },
-        propertyName: SomeInteger,
-        severity: Error,
-        validatorName: FooInputDtoValidator
+        "propertyName": "SomeInteger"
       }
     },
     {
-      Message: 'Some String' must be equal to 'hello'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: write,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 12
-        }
+      "message": "'Some String' must be equal to 'hello'.",
+      "path": [
+        "write"
       ],
-      Extensions: {
-        argumentName: foo,
-        attemptedValue: -1,
-        code: FairyBread_ValidationError,
-        errorCode: EqualValidator,
-        errorMessage: 'Some String' must be equal to 'hello'.,
-        formattedMessagePlaceholderValues: {
-          ComparisonProperty: ,
-          ComparisonValue: hello,
-          PropertyName: Some String,
-          PropertyValue: -1
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "foo",
+        "validatorName": "FooInputDtoValidator",
+        "errorCode": "EqualValidator",
+        "errorMessage": "'Some String' must be equal to 'hello'.",
+        "attemptedValue": "-1",
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "ComparisonValue": "hello",
+          "ComparisonProperty": "",
+          "PropertyName": "Some String",
+          "PropertyValue": "-1",
+          "PropertyPath": "SomeString"
         },
-        propertyName: SomeString,
-        severity: Error,
-        validatorName: FooInputDtoValidator
+        "propertyName": "SomeString"
       }
     },
     {
-      Message: The specified condition was not met for 'Email Address'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: write,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 12
-        }
+      "message": "The specified condition was not met for 'Email Address'.",
+      "path": [
+        "write"
       ],
-      Extensions: {
-        argumentName: bar,
-        attemptedValue: -1,
-        code: FairyBread_ValidationError,
-        errorCode: AsyncPredicateValidator,
-        errorMessage: The specified condition was not met for 'Email Address'.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: Email Address,
-          PropertyValue: -1
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "bar",
+        "validatorName": "BarInputDtoAsyncValidator",
+        "errorCode": "AsyncPredicateValidator",
+        "errorMessage": "The specified condition was not met for 'Email Address'.",
+        "attemptedValue": "-1",
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": "Email Address",
+          "PropertyValue": "-1",
+          "PropertyPath": "EmailAddress"
         },
-        propertyName: EmailAddress,
-        severity: Error,
-        validatorName: BarInputDtoAsyncValidator
+        "propertyName": "EmailAddress"
       }
     }
   ],
-  IsDataSet: true
+  "data": null
 }

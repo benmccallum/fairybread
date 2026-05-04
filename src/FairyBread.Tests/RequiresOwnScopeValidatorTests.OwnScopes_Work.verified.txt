@@ -1,141 +1,97 @@
 ﻿{
-  Errors: [
+  "errors": [
     {
-      Message: 'Some Integer' must be greater than or equal to '50'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: read,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 9
-        }
+      "message": "'Some Integer' must be greater than or equal to '50'.",
+      "path": [
+        "read"
       ],
-      Extensions: {
-        argumentName: foo,
-        attemptedValue: 1,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanOrEqualValidator,
-        errorMessage: 'Some Integer' must be greater than or equal to '50'.,
-        formattedMessagePlaceholderValues: {
-          ComparisonProperty: ,
-          ComparisonValue: 50,
-          PropertyName: Some Integer,
-          PropertyValue: 1
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "foo",
+        "validatorName": "StandardValidator",
+        "errorCode": "GreaterThanOrEqualValidator",
+        "errorMessage": "'Some Integer' must be greater than or equal to '50'.",
+        "attemptedValue": 1,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "ComparisonValue": 50,
+          "ComparisonProperty": "",
+          "PropertyName": "Some Integer",
+          "PropertyValue": 1,
+          "PropertyPath": "SomeInteger"
         },
-        propertyName: SomeInteger,
-        severity: Error,
-        validatorName: StandardValidator
+        "propertyName": "SomeInteger"
       }
     },
     {
-      Message: 'Some Integer' must be greater than or equal to '100'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: read,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 9
-        }
+      "message": "'Some Integer' must be greater than or equal to '100'.",
+      "path": [
+        "read"
       ],
-      Extensions: {
-        argumentName: foo,
-        attemptedValue: 1,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanOrEqualValidator,
-        errorMessage: 'Some Integer' must be greater than or equal to '100'.,
-        formattedMessagePlaceholderValues: {
-          ComparisonProperty: ,
-          ComparisonValue: 100,
-          PropertyName: Some Integer,
-          PropertyValue: 1
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "foo",
+        "validatorName": "AnotherStandardValidator",
+        "errorCode": "GreaterThanOrEqualValidator",
+        "errorMessage": "'Some Integer' must be greater than or equal to '100'.",
+        "attemptedValue": 1,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "ComparisonValue": 100,
+          "ComparisonProperty": "",
+          "PropertyName": "Some Integer",
+          "PropertyValue": 1,
+          "PropertyPath": "SomeInteger"
         },
-        propertyName: SomeInteger,
-        severity: Error,
-        validatorName: AnotherStandardValidator
+        "propertyName": "SomeInteger"
       }
     },
     {
-      Message: 'Some Integer' must be greater than or equal to '999'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: read,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 9
-        }
+      "message": "'Some Integer' must be greater than or equal to '999'.",
+      "path": [
+        "read"
       ],
-      Extensions: {
-        argumentName: foo,
-        attemptedValue: 1,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanOrEqualValidator,
-        errorMessage: 'Some Integer' must be greater than or equal to '999'.,
-        formattedMessagePlaceholderValues: {
-          ComparisonProperty: ,
-          ComparisonValue: 999,
-          PropertyName: Some Integer,
-          PropertyValue: 1
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "foo",
+        "validatorName": "RequiresOwnScopeValidator",
+        "errorCode": "GreaterThanOrEqualValidator",
+        "errorMessage": "'Some Integer' must be greater than or equal to '999'.",
+        "attemptedValue": 1,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "ComparisonValue": 999,
+          "ComparisonProperty": "",
+          "PropertyName": "Some Integer",
+          "PropertyValue": 1,
+          "PropertyPath": "SomeInteger"
         },
-        propertyName: SomeInteger,
-        severity: Error,
-        validatorName: RequiresOwnScopeValidator
+        "propertyName": "SomeInteger"
       }
     },
     {
-      Message: 'Some Integer' must be greater than or equal to '9999'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: read,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 9
-        }
+      "message": "'Some Integer' must be greater than or equal to '9999'.",
+      "path": [
+        "read"
       ],
-      Extensions: {
-        argumentName: foo,
-        attemptedValue: 1,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanOrEqualValidator,
-        errorMessage: 'Some Integer' must be greater than or equal to '9999'.,
-        formattedMessagePlaceholderValues: {
-          ComparisonProperty: ,
-          ComparisonValue: 9999,
-          PropertyName: Some Integer,
-          PropertyValue: 1
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "foo",
+        "validatorName": "AnotherRequiresOwnScopeValidator",
+        "errorCode": "GreaterThanOrEqualValidator",
+        "errorMessage": "'Some Integer' must be greater than or equal to '9999'.",
+        "attemptedValue": 1,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "ComparisonValue": 9999,
+          "ComparisonProperty": "",
+          "PropertyName": "Some Integer",
+          "PropertyValue": 1,
+          "PropertyPath": "SomeInteger"
         },
-        propertyName: SomeInteger,
-        severity: Error,
-        validatorName: AnotherRequiresOwnScopeValidator
+        "propertyName": "SomeInteger"
       }
     }
   ],
-  IsDataSet: true
+  "data": null
 }

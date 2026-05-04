@@ -91,9 +91,13 @@ public class GeneralTests
         var result2 = await executor.ExecuteAsync(query);
         var result3 = await executor.ExecuteAsync(query);
 
-
         // Assert
-        await Verifier.Verify(new { result1, result2, result3 });
+        await Verifier.Verify(new
+        {
+            result1 = result1.ToJson(withIndentations: true),
+            result2 = result2.ToJson(withIndentations: true),
+            result3 = result3.ToJson(withIndentations: true),
+        });
     }
 
     [Fact]

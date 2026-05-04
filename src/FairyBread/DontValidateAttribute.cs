@@ -1,4 +1,4 @@
-﻿namespace FairyBread;
+namespace FairyBread;
 
 /// <summary>
 /// Instructs FairyBread to not run any validation on the annotated argument.
@@ -9,7 +9,7 @@ public class DontValidateAttribute : ArgumentDescriptorAttribute
     protected override void OnConfigure(
         IDescriptorContext context,
         IArgumentDescriptor descriptor,
-        ParameterInfo parameter)
+        ParameterInfo? parameter)
     {
         descriptor.DontValidate();
     }
@@ -23,9 +23,9 @@ public static class DontValidateArgumentDescriptorExtensions
     public static IArgumentDescriptor DontValidate(
         this IArgumentDescriptor descriptor)
     {
-        descriptor.Extend().OnBeforeNaming((completionContext, argDef) =>
+        descriptor.Extend().OnBeforeNaming((completionContext, argConfig) =>
         {
-            argDef.ContextData[WellKnownContextData.DontValidate] = true;
+            argConfig.Features.GetOrSet<FairyBreadFieldFeature>().DontValidate = true;
         });
 
         return descriptor;

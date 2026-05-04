@@ -1,14 +1,14 @@
-﻿namespace FairyBread;
+namespace FairyBread;
 
 internal class ValidationMiddlewareInjector : TypeInterceptor
 {
-    private FieldMiddlewareDefinition? _validationFieldMiddlewareDef;
+    private FieldMiddlewareConfiguration? _validationFieldMiddlewareConfig;
 
     public override void OnBeforeCompleteType(
         ITypeCompletionContext completionContext,
-        DefinitionBase definition)
+        TypeSystemConfiguration configuration)
     {
-        if (definition is not ObjectTypeDefinition objTypeDef)
+        if (configuration is not ObjectTypeConfiguration objTypeConfig)
         {
             return;
         }
@@ -18,18 +18,16 @@ internal class ValidationMiddlewareInjector : TypeInterceptor
         var validatorRegistry = completionContext.Services
             .GetRequiredService<IValidatorRegistry>();
 
-        foreach (var fieldDef in objTypeDef.Fields)
+        foreach (var fieldConfig in objTypeConfig.Fields)
         {
             // Don't add validation middleware unless:
             // 1. we have args
             var needsValidationMiddleware = false;
 
-            foreach (var argDef in fieldDef.Arguments)
+            foreach (var argConfig in fieldConfig.Arguments)
             {
-                var argCoord = new SchemaCoordinate(objTypeDef.Name, fieldDef.Name, argDef.Name);
-
                 // 2. the argument should be validated according to options func
-                if (!options.ShouldValidateArgument(objTypeDef, fieldDef, argDef))
+                if (!options.ShouldValidateArgument(objTypeConfig, fieldConfig, argConfig))
                 {
                     continue;
                 }
@@ -38,7 +36,7 @@ internal class ValidationMiddlewareInjector : TypeInterceptor
                 List<ValidatorDescriptor> validatorDescs;
                 try
                 {
-                    validatorDescs = DetermineValidatorsForArg(validatorRegistry, argDef);
+                    validatorDescs = DetermineValidatorsForArg(validatorRegistry, argConfig);
                     if (validatorDescs.Count < 1)
                     {
                         continue;
@@ -47,44 +45,41 @@ internal class ValidationMiddlewareInjector : TypeInterceptor
                 catch (Exception ex)
                 {
                     throw new Exception(
-                        $"Problem getting runtime type for argument '{argDef.Name}' " +
-                        $"in field '{fieldDef.Name}' on object type '{objTypeDef.Name}'.",
+                        $"Problem getting runtime type for argument '{argConfig.Name}' " +
+                        $"in field '{fieldConfig.Name}' on object type '{objTypeConfig.Name}'.",
                         ex);
-                }
-
-                // Cleanup context now we're done with these
-                foreach (var key in argDef.ContextData.Keys)
-                {
-                    if (key.StartsWith(WellKnownContextData.Prefix))
-                    {
-                        argDef.ContextData.Remove(key);
-                    }
                 }
 
                 validatorDescs.TrimExcess();
                 needsValidationMiddleware = true;
-                argDef.ContextData[WellKnownContextData.ValidatorDescriptors] = validatorDescs.AsReadOnly();
+
+                var feature = argConfig.Features.GetOrSet<FairyBreadFieldFeature>();
+                feature.ValidatorDescriptors = validatorDescs.AsReadOnly();
+                // Cleanup transient build-time state now that we're done with it
+                feature.ExplicitValidatorTypes = null;
             }
 
             if (needsValidationMiddleware)
             {
-                if (_validationFieldMiddlewareDef is null)
+                if (_validationFieldMiddlewareConfig is null)
                 {
-                    _validationFieldMiddlewareDef = new FieldMiddlewareDefinition(
+                    _validationFieldMiddlewareConfig = new FieldMiddlewareConfiguration(
                         FieldClassMiddlewareFactory.Create<ValidationMiddleware>());
                 }
 
-                fieldDef.MiddlewareDefinitions.Insert(0, _validationFieldMiddlewareDef);
+                fieldConfig.MiddlewareConfigurations.Insert(0, _validationFieldMiddlewareConfig);
             }
         }
     }
 
     private static List<ValidatorDescriptor> DetermineValidatorsForArg(
         IValidatorRegistry validatorRegistry,
-        ArgumentDefinition argDef)
+        ArgumentConfiguration argConfig)
     {
+        var feature = argConfig.Features.Get<FairyBreadFieldFeature>();
+
         // If validation is explicitly disabled, return none so validation middleware won't be added
-        if (argDef.ContextData.ContainsKey(WellKnownContextData.DontValidate))
+        if (feature?.DontValidate == true)
         {
             return new List<ValidatorDescriptor>(0);
         }
@@ -92,10 +87,10 @@ internal class ValidationMiddlewareInjector : TypeInterceptor
         var validators = new List<ValidatorDescriptor>();
 
         // Include implicit validator/s first (if allowed)
-        if (!argDef.ContextData.ContainsKey(WellKnownContextData.DontValidateImplicitly))
+        if (feature?.DontValidateImplicitly != true)
         {
             // And if we can figure out the arg's runtime type
-            var argRuntimeType = TryGetArgRuntimeType(argDef);
+            var argRuntimeType = TryGetArgRuntimeType(argConfig);
             if (argRuntimeType is not null)
             {
                 if (validatorRegistry.Cache.TryGetValue(argRuntimeType, out var implicitValidators) &&
@@ -107,8 +102,7 @@ internal class ValidationMiddlewareInjector : TypeInterceptor
         }
 
         // Include explicit validator/s (that aren't already added implicitly)
-        if (argDef.ContextData.TryGetValue(WellKnownContextData.ExplicitValidatorTypes, out var explicitValidatorTypesRaw) &&
-            explicitValidatorTypesRaw is IEnumerable<Type> explicitValidatorTypes)
+        if (feature?.ExplicitValidatorTypes is { } explicitValidatorTypes)
         {
             // TODO: Potentially check and throw if there's a validator being explicitly applied for the wrong runtime type
 
@@ -127,14 +121,14 @@ internal class ValidationMiddlewareInjector : TypeInterceptor
     }
 
     private static Type? TryGetArgRuntimeType(
-        ArgumentDefinition argDef)
+        ArgumentConfiguration argConfig)
     {
-        if (argDef.Parameter?.ParameterType is { } argRuntimeType)
+        if (argConfig.Parameter?.ParameterType is { } argRuntimeType)
         {
             return argRuntimeType;
         }
 
-        if (argDef.Type is ExtendedTypeReference extTypeRef)
+        if (argConfig.Type is ExtendedTypeReference extTypeRef)
         {
             return TryGetRuntimeType(extTypeRef.Type);
         }

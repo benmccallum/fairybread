@@ -1,4 +1,4 @@
-﻿namespace Microsoft.Extensions.DependencyInjection;
+namespace Microsoft.Extensions.DependencyInjection;
 
 public static class IRequestExecutorBuilderExtensions
 {
@@ -6,7 +6,6 @@ public static class IRequestExecutorBuilderExtensions
         this IRequestExecutorBuilder requestExecutorBuilder,
         Action<IFairyBreadOptions>? configureOptions = null)
     {
-        // Services
         var services = requestExecutorBuilder.Services;
 
         var options = new DefaultFairyBreadOptions();
@@ -19,7 +18,26 @@ public static class IRequestExecutorBuilderExtensions
 
         services.TryAddSingleton<IValidationErrorsHandler, DefaultValidationErrorsHandler>();
 
-        // Executor builder
+        // HC v16 schema services no longer chain to app services, so bridge each
+        // FairyBread service so that the singleton lives on the app side (where
+        // user customizations are registered) and is reachable from schema-build
+        // and request-time code paths via schema services.
+        requestExecutorBuilder.ConfigureSchemaServices(schemaServices =>
+        {
+            schemaServices.AddSingleton<IFairyBreadOptions>(sp =>
+                sp.GetRequiredService<IRootServiceProviderAccessor>()
+                    .ServiceProvider.GetRequiredService<IFairyBreadOptions>());
+            schemaServices.AddSingleton<IValidatorRegistry>(sp =>
+                sp.GetRequiredService<IRootServiceProviderAccessor>()
+                    .ServiceProvider.GetRequiredService<IValidatorRegistry>());
+            schemaServices.AddSingleton<IValidatorProvider>(sp =>
+                sp.GetRequiredService<IRootServiceProviderAccessor>()
+                    .ServiceProvider.GetRequiredService<IValidatorProvider>());
+            schemaServices.AddSingleton<IValidationErrorsHandler>(sp =>
+                sp.GetRequiredService<IRootServiceProviderAccessor>()
+                    .ServiceProvider.GetRequiredService<IValidationErrorsHandler>());
+        });
+
         requestExecutorBuilder.TryAddTypeInterceptor<ValidationMiddlewareInjector>();
 
         return requestExecutorBuilder;

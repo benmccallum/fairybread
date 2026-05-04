@@ -1,119 +1,89 @@
 ﻿{
-  result1: {
-    Errors: [
-      {
-        Message: 'Some Integer' must be equal to '1'.,
-        Code: FairyBread_ValidationError,
-        Path: {
-          Name: read,
-          Parent: {
-            IsRoot: true
-          },
-          Length: 1,
-          IsRoot: false
+  result1:
+{
+  "errors": [
+    {
+      "message": "'Some Integer' must be equal to '1'.",
+      "path": [
+        "read"
+      ],
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "foo",
+        "validatorName": "FooInputDtoValidator",
+        "errorCode": "EqualValidator",
+        "errorMessage": "'Some Integer' must be equal to '1'.",
+        "attemptedValue": -1,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "ComparisonValue": 1,
+          "ComparisonProperty": "",
+          "PropertyName": "Some Integer",
+          "PropertyValue": -1,
+          "PropertyPath": "SomeInteger"
         },
-        Locations: [
-          {
-            Line: 3,
-            Column: 21
-          }
-        ],
-        Extensions: {
-          argumentName: foo,
-          attemptedValue: -1,
-          code: FairyBread_ValidationError,
-          errorCode: EqualValidator,
-          errorMessage: 'Some Integer' must be equal to '1'.,
-          formattedMessagePlaceholderValues: {
-            ComparisonProperty: ,
-            ComparisonValue: 1,
-            PropertyName: Some Integer,
-            PropertyValue: -1
-          },
-          propertyName: SomeInteger,
-          severity: Error,
-          validatorName: FooInputDtoValidator
-        }
+        "propertyName": "SomeInteger"
       }
-    ],
-    IsDataSet: true
-  },
-  result2: {
-    Errors: [
-      {
-        Message: 'Some Integer' must be equal to '1'.,
-        Code: FairyBread_ValidationError,
-        Path: {
-          Name: read,
-          Parent: {
-            IsRoot: true
-          },
-          Length: 1,
-          IsRoot: false
+    }
+  ],
+  "data": null
+},
+  result2:
+{
+  "errors": [
+    {
+      "message": "'Some Integer' must be equal to '1'.",
+      "path": [
+        "read"
+      ],
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "foo",
+        "validatorName": "FooInputDtoValidator",
+        "errorCode": "EqualValidator",
+        "errorMessage": "'Some Integer' must be equal to '1'.",
+        "attemptedValue": -1,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "ComparisonValue": 1,
+          "ComparisonProperty": "",
+          "PropertyName": "Some Integer",
+          "PropertyValue": -1,
+          "PropertyPath": "SomeInteger"
         },
-        Locations: [
-          {
-            Line: 3,
-            Column: 21
-          }
-        ],
-        Extensions: {
-          argumentName: foo,
-          attemptedValue: -1,
-          code: FairyBread_ValidationError,
-          errorCode: EqualValidator,
-          errorMessage: 'Some Integer' must be equal to '1'.,
-          formattedMessagePlaceholderValues: {
-            ComparisonProperty: ,
-            ComparisonValue: 1,
-            PropertyName: Some Integer,
-            PropertyValue: -1
-          },
-          propertyName: SomeInteger,
-          severity: Error,
-          validatorName: FooInputDtoValidator
-        }
+        "propertyName": "SomeInteger"
       }
-    ],
-    IsDataSet: true
-  },
-  result3: {
-    Errors: [
-      {
-        Message: 'Some Integer' must be equal to '1'.,
-        Code: FairyBread_ValidationError,
-        Path: {
-          Name: read,
-          Parent: {
-            IsRoot: true
-          },
-          Length: 1,
-          IsRoot: false
+    }
+  ],
+  "data": null
+},
+  result3:
+{
+  "errors": [
+    {
+      "message": "'Some Integer' must be equal to '1'.",
+      "path": [
+        "read"
+      ],
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "foo",
+        "validatorName": "FooInputDtoValidator",
+        "errorCode": "EqualValidator",
+        "errorMessage": "'Some Integer' must be equal to '1'.",
+        "attemptedValue": -1,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "ComparisonValue": 1,
+          "ComparisonProperty": "",
+          "PropertyName": "Some Integer",
+          "PropertyValue": -1,
+          "PropertyPath": "SomeInteger"
         },
-        Locations: [
-          {
-            Line: 3,
-            Column: 21
-          }
-        ],
-        Extensions: {
-          argumentName: foo,
-          attemptedValue: -1,
-          code: FairyBread_ValidationError,
-          errorCode: EqualValidator,
-          errorMessage: 'Some Integer' must be equal to '1'.,
-          formattedMessagePlaceholderValues: {
-            ComparisonProperty: ,
-            ComparisonValue: 1,
-            PropertyName: Some Integer,
-            PropertyValue: -1
-          },
-          propertyName: SomeInteger,
-          severity: Error,
-          validatorName: FooInputDtoValidator
-        }
+        "propertyName": "SomeInteger"
       }
-    ],
-    IsDataSet: true
-  }
+    }
+  ],
+  "data": null
+}
 }

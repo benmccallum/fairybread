@@ -1,4 +1,4 @@
-﻿namespace FairyBread;
+namespace FairyBread;
 
 public class DefaultFairyBreadOptions : IFairyBreadOptions
 {
@@ -6,6 +6,6 @@ public class DefaultFairyBreadOptions : IFairyBreadOptions
     public virtual bool ThrowIfNoValidatorsFound { get; set; } = true;
 
     /// <inheritdoc/>
-    public Func<ObjectTypeDefinition, ObjectFieldDefinition, ArgumentDefinition, bool> ShouldValidateArgument { get; set; }
+    public Func<ObjectTypeConfiguration, ObjectFieldConfiguration, ArgumentConfiguration, bool> ShouldValidateArgument { get; set; }
         = (o, f, a) => true;
 }

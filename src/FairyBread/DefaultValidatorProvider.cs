@@ -1,4 +1,4 @@
-﻿namespace FairyBread;
+namespace FairyBread;
 
 public class DefaultValidatorProvider : IValidatorProvider
 {
@@ -10,17 +10,15 @@ public class DefaultValidatorProvider : IValidatorProvider
         ValidatorRegistry = validatorRegistry;
     }
 
-    public virtual IEnumerable<ResolvedValidator> GetValidators(IMiddlewareContext context, IInputField argument)
+    public virtual IEnumerable<ResolvedValidator> GetValidators(IMiddlewareContext context, IInputValueDefinition argument)
     {
-        if (!argument.ContextData.TryGetValue(
-                WellKnownContextData.ValidatorDescriptors,
-                out var validatorDescriptorsRaw) ||
-            validatorDescriptorsRaw is not IEnumerable<ValidatorDescriptor> validatorDescriptors)
+        var feature = argument.Features.Get<FairyBreadFieldFeature>();
+        if (feature?.ValidatorDescriptors is null)
         {
             yield break;
         }
 
-        foreach (var validatorDescriptor in validatorDescriptors)
+        foreach (var validatorDescriptor in feature.ValidatorDescriptors)
         {
             if (validatorDescriptor.RequiresOwnScope)
             {

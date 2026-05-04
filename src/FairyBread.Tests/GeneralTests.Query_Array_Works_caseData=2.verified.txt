@@ -1,6 +1,5 @@
 ﻿{
-  Data: {
-    readWithArrayArg: SomeInteger: 1, SomeString: hello
-  },
-  IsDataSet: true
+  "data": {
+    "readWithArrayArg": "SomeInteger: 1, SomeString: hello"
+  }
 }

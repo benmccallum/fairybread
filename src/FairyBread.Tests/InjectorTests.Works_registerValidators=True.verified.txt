@@ -1,1263 +1,761 @@
 ﻿{
-  Errors: [
+  "errors": [
     {
-      Message: '' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: scalarArgsA,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 16
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "arrayArgA"
       ],
-      Extensions: {
-        argumentName: a,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: '' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: null,
-          PropertyValue: 0
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "items",
+        "validatorName": "ArrayOfNullableIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "CollectionIndex": 0,
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": "x[0]"
         },
-        severity: Error,
-        validatorName: IntValidator
+        "propertyName": "x[0]"
       }
     },
     {
-      Message: '' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: scalarArgsA,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 16
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "arrayArgA"
       ],
-      Extensions: {
-        argumentName: b,
-        attemptedValue: false,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: '' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: null,
-          PropertyValue: false
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "items",
+        "validatorName": "ArrayOfNullableIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "CollectionIndex": 1,
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": "x[1]"
         },
-        severity: Error,
-        validatorName: BoolValidator
+        "propertyName": "x[1]"
       }
     },
     {
-      Message: '' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: scalarArgsB,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 44
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "listArgA"
       ],
-      Extensions: {
-        argumentName: a,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: '' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: null,
-          PropertyValue: 0
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "items",
+        "validatorName": "ListOfNullableIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "CollectionIndex": 0,
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": "x[0]"
         },
-        severity: Error,
-        validatorName: IntValidator
+        "propertyName": "x[0]"
       }
     },
     {
-      Message: '' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: scalarArgsB,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 44
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "listArgA"
       ],
-      Extensions: {
-        argumentName: b,
-        attemptedValue: false,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: '' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: null,
-          PropertyValue: false
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "items",
+        "validatorName": "ListOfNullableIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "CollectionIndex": 1,
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": "x[1]"
         },
-        severity: Error,
-        validatorName: BoolValidator
+        "propertyName": "x[1]"
       }
     },
     {
-      Message: '' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: scalarArgsC,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 72
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "listArgB"
       ],
-      Extensions: {
-        argumentName: a,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: '' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: null,
-          PropertyValue: 0
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "items",
+        "validatorName": "ListOfNullableIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "CollectionIndex": 0,
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": "x[0]"
         },
-        severity: Error,
-        validatorName: IntValidator
+        "propertyName": "x[0]"
       }
     },
     {
-      Message: '' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: scalarArgsC,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 72
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "listArgB"
       ],
-      Extensions: {
-        argumentName: b,
-        attemptedValue: false,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: '' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: null,
-          PropertyValue: false
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "items",
+        "validatorName": "ListOfNullableIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "CollectionIndex": 1,
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": "x[1]"
         },
-        severity: Error,
-        validatorName: BoolValidator
+        "propertyName": "x[1]"
       }
     },
     {
-      Message: '' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: scalarArgsD,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 100
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "listArgC"
       ],
-      Extensions: {
-        argumentName: a,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: '' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: null,
-          PropertyValue: 0
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "items",
+        "validatorName": "ListOfNullableIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "CollectionIndex": 0,
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": "x[0]"
         },
-        severity: Error,
-        validatorName: IntValidator
+        "propertyName": "x[0]"
       }
     },
     {
-      Message: '' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: scalarArgsD,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 100
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "listArgC"
       ],
-      Extensions: {
-        argumentName: b,
-        attemptedValue: false,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: '' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: null,
-          PropertyValue: false
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "items",
+        "validatorName": "ListOfNullableIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "CollectionIndex": 1,
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": "x[1]"
         },
-        severity: Error,
-        validatorName: BoolValidator
+        "propertyName": "x[1]"
       }
     },
     {
-      Message: '' must be equal to 'True'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: nullableScalarArgsA,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 128
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "listArgD"
       ],
-      Extensions: {
-        argumentName: b,
-        attemptedValue: false,
-        code: FairyBread_ValidationError,
-        errorCode: EqualValidator,
-        errorMessage: '' must be equal to 'True'.,
-        formattedMessagePlaceholderValues: {
-          ComparisonProperty: ,
-          ComparisonValue: true,
-          PropertyName: null,
-          PropertyValue: false
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "items",
+        "validatorName": "ListOfNullableIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "CollectionIndex": 0,
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": "x[0]"
         },
-        severity: Error,
-        validatorName: NullableBoolValidator
+        "propertyName": "x[0]"
       }
     },
     {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: nullableScalarArgsA,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 128
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "listArgD"
       ],
-      Extensions: {
-        argumentName: a,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: 0
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "items",
+        "validatorName": "ListOfNullableIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "CollectionIndex": 1,
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": "x[1]"
         },
-        severity: Error,
-        validatorName: NullableIntValidator
+        "propertyName": "x[1]"
       }
     },
     {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: nullableScalarArgsB,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 164
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "listOfListArgC"
       ],
-      Extensions: {
-        argumentName: a,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: 0
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "items",
+        "validatorName": "ListOfListOfNullableIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "CollectionIndex": 0,
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": "x[0][0]"
         },
-        severity: Error,
-        validatorName: NullableIntValidator
+        "propertyName": "x[0][0]"
       }
     },
     {
-      Message: '' must be equal to 'True'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: nullableScalarArgsB,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 164
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "listOfListArgC"
       ],
-      Extensions: {
-        argumentName: b,
-        attemptedValue: false,
-        code: FairyBread_ValidationError,
-        errorCode: EqualValidator,
-        errorMessage: '' must be equal to 'True'.,
-        formattedMessagePlaceholderValues: {
-          ComparisonProperty: ,
-          ComparisonValue: true,
-          PropertyName: null,
-          PropertyValue: false
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "items",
+        "validatorName": "ListOfListOfNullableIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "CollectionIndex": 1,
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": "x[0][1]"
         },
-        severity: Error,
-        validatorName: NullableBoolValidator
+        "propertyName": "x[0][1]"
       }
     },
     {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: nullableScalarArgsC,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 200
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "listOfListArgC"
       ],
-      Extensions: {
-        argumentName: a,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: 0
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "items",
+        "validatorName": "ListOfListOfNullableIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "CollectionIndex": 0,
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": "x[1][0]"
         },
-        severity: Error,
-        validatorName: NullableIntValidator
+        "propertyName": "x[1][0]"
       }
     },
     {
-      Message: '' must be equal to 'True'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: nullableScalarArgsC,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 200
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "listOfListArgC"
       ],
-      Extensions: {
-        argumentName: b,
-        attemptedValue: false,
-        code: FairyBread_ValidationError,
-        errorCode: EqualValidator,
-        errorMessage: '' must be equal to 'True'.,
-        formattedMessagePlaceholderValues: {
-          ComparisonProperty: ,
-          ComparisonValue: true,
-          PropertyName: null,
-          PropertyValue: false
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "items",
+        "validatorName": "ListOfListOfNullableIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "CollectionIndex": 1,
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": "x[1][1]"
         },
-        severity: Error,
-        validatorName: NullableBoolValidator
+        "propertyName": "x[1][1]"
       }
     },
     {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: nullableScalarArgsD,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 236
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "nullableScalarArgsA"
       ],
-      Extensions: {
-        argumentName: a,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: 0
-        },
-        severity: Error,
-        validatorName: NullableIntValidator
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "a",
+        "validatorName": "NullableIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": ""
+        }
       }
     },
     {
-      Message: '' must be equal to 'True'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: nullableScalarArgsD,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 236
-        }
+      "message": "'' must be equal to 'True'.",
+      "path": [
+        "nullableScalarArgsA"
       ],
-      Extensions: {
-        argumentName: b,
-        attemptedValue: false,
-        code: FairyBread_ValidationError,
-        errorCode: EqualValidator,
-        errorMessage: '' must be equal to 'True'.,
-        formattedMessagePlaceholderValues: {
-          ComparisonProperty: ,
-          ComparisonValue: true,
-          PropertyName: null,
-          PropertyValue: false
-        },
-        severity: Error,
-        validatorName: NullableBoolValidator
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "b",
+        "validatorName": "NullableBoolValidator",
+        "errorCode": "EqualValidator",
+        "errorMessage": "'' must be equal to 'True'.",
+        "attemptedValue": false,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "ComparisonValue": true,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": false,
+          "PropertyPath": ""
+        }
       }
     },
     {
-      Message: 'B' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: objectArgA,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 272
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "nullableScalarArgsB"
       ],
-      Extensions: {
-        argumentName: input,
-        attemptedValue: false,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: 'B' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: B,
-          PropertyValue: false
-        },
-        propertyName: B,
-        severity: Error,
-        validatorName: TestInputValidator
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "a",
+        "validatorName": "NullableIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": ""
+        }
       }
     },
     {
-      Message: 'A' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: objectArgA,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 272
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "nullableScalarArgsC"
       ],
-      Extensions: {
-        argumentName: input,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: 'A' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: A,
-          PropertyValue: 0
-        },
-        propertyName: A,
-        severity: Error,
-        validatorName: TestInputValidator
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "a",
+        "validatorName": "NullableIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": ""
+        }
       }
     },
     {
-      Message: 'B' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: objectArgB,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 310
-        }
+      "message": "'' must be greater than '0'.",
+      "path": [
+        "nullableScalarArgsD"
       ],
-      Extensions: {
-        argumentName: input,
-        attemptedValue: false,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: 'B' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: B,
-          PropertyValue: false
-        },
-        propertyName: B,
-        severity: Error,
-        validatorName: TestInputValidator
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "a",
+        "validatorName": "NullableIntValidator",
+        "errorCode": "GreaterThanValidator",
+        "errorMessage": "'' must be greater than '0'.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "ComparisonValue": 0,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": ""
+        }
       }
     },
     {
-      Message: 'A' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: objectArgB,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 310
-        }
+      "message": "'' must be equal to 'True'.",
+      "path": [
+        "nullableScalarArgsD"
       ],
-      Extensions: {
-        argumentName: input,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: 'A' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: A,
-          PropertyValue: 0
-        },
-        propertyName: A,
-        severity: Error,
-        validatorName: TestInputValidator
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "b",
+        "validatorName": "NullableBoolValidator",
+        "errorCode": "EqualValidator",
+        "errorMessage": "'' must be equal to 'True'.",
+        "attemptedValue": false,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "ComparisonValue": true,
+          "ComparisonProperty": "",
+          "PropertyName": null,
+          "PropertyValue": false,
+          "PropertyPath": ""
+        }
       }
     },
     {
-      Message: 'A' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: objectArgC,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 348
-        }
+      "message": "'A' must not be empty.",
+      "path": [
+        "objectArgA"
       ],
-      Extensions: {
-        argumentName: input,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: 'A' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: A,
-          PropertyValue: 0
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "input",
+        "validatorName": "TestInputValidator",
+        "errorCode": "NotEmptyValidator",
+        "errorMessage": "'A' must not be empty.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": "A",
+          "PropertyValue": 0,
+          "PropertyPath": "A"
         },
-        propertyName: A,
-        severity: Error,
-        validatorName: TestInputValidator
+        "propertyName": "A"
       }
     },
     {
-      Message: 'B' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: objectArgC,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 348
-        }
+      "message": "'B' must not be empty.",
+      "path": [
+        "objectArgA"
       ],
-      Extensions: {
-        argumentName: input,
-        attemptedValue: false,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: 'B' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: B,
-          PropertyValue: false
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "input",
+        "validatorName": "TestInputValidator",
+        "errorCode": "NotEmptyValidator",
+        "errorMessage": "'B' must not be empty.",
+        "attemptedValue": false,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": "B",
+          "PropertyValue": false,
+          "PropertyPath": "B"
         },
-        propertyName: B,
-        severity: Error,
-        validatorName: TestInputValidator
+        "propertyName": "B"
       }
     },
     {
-      Message: 'A' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: objectArgD,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 386
-        }
+      "message": "'A' must not be empty.",
+      "path": [
+        "objectArgB"
       ],
-      Extensions: {
-        argumentName: input,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: 'A' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: A,
-          PropertyValue: 0
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "input",
+        "validatorName": "TestInputValidator",
+        "errorCode": "NotEmptyValidator",
+        "errorMessage": "'A' must not be empty.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": "A",
+          "PropertyValue": 0,
+          "PropertyPath": "A"
         },
-        propertyName: A,
-        severity: Error,
-        validatorName: TestInputValidator
+        "propertyName": "A"
       }
     },
     {
-      Message: 'B' must not be empty.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: objectArgD,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 386
-        }
+      "message": "'B' must not be empty.",
+      "path": [
+        "objectArgB"
       ],
-      Extensions: {
-        argumentName: input,
-        attemptedValue: false,
-        code: FairyBread_ValidationError,
-        errorCode: NotEmptyValidator,
-        errorMessage: 'B' must not be empty.,
-        formattedMessagePlaceholderValues: {
-          PropertyName: B,
-          PropertyValue: false
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "input",
+        "validatorName": "TestInputValidator",
+        "errorCode": "NotEmptyValidator",
+        "errorMessage": "'B' must not be empty.",
+        "attemptedValue": false,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": "B",
+          "PropertyValue": false,
+          "PropertyPath": "B"
         },
-        propertyName: B,
-        severity: Error,
-        validatorName: TestInputValidator
+        "propertyName": "B"
       }
     },
     {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: arrayArgA,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 424
-        }
+      "message": "'A' must not be empty.",
+      "path": [
+        "objectArgC"
       ],
-      Extensions: {
-        argumentName: items,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          CollectionIndex: 0,
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: 0
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "input",
+        "validatorName": "TestInputValidator",
+        "errorCode": "NotEmptyValidator",
+        "errorMessage": "'A' must not be empty.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": "A",
+          "PropertyValue": 0,
+          "PropertyPath": "A"
         },
-        propertyName: x[0],
-        severity: Error,
-        validatorName: ArrayOfNullableIntValidator
+        "propertyName": "A"
       }
     },
     {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: arrayArgA,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 424
-        }
+      "message": "'B' must not be empty.",
+      "path": [
+        "objectArgC"
       ],
-      Extensions: {
-        argumentName: items,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          CollectionIndex: 1,
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: 0
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "input",
+        "validatorName": "TestInputValidator",
+        "errorCode": "NotEmptyValidator",
+        "errorMessage": "'B' must not be empty.",
+        "attemptedValue": false,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": "B",
+          "PropertyValue": false,
+          "PropertyPath": "B"
         },
-        propertyName: x[1],
-        severity: Error,
-        validatorName: ArrayOfNullableIntValidator
+        "propertyName": "B"
       }
     },
     {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: listArgA,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 449
-        }
+      "message": "'A' must not be empty.",
+      "path": [
+        "objectArgD"
       ],
-      Extensions: {
-        argumentName: items,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          CollectionIndex: 0,
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: 0
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "input",
+        "validatorName": "TestInputValidator",
+        "errorCode": "NotEmptyValidator",
+        "errorMessage": "'A' must not be empty.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": "A",
+          "PropertyValue": 0,
+          "PropertyPath": "A"
         },
-        propertyName: x[0],
-        severity: Error,
-        validatorName: ListOfNullableIntValidator
+        "propertyName": "A"
       }
     },
     {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: listArgA,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 449
-        }
+      "message": "'B' must not be empty.",
+      "path": [
+        "objectArgD"
       ],
-      Extensions: {
-        argumentName: items,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          CollectionIndex: 1,
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: 0
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "input",
+        "validatorName": "TestInputValidator",
+        "errorCode": "NotEmptyValidator",
+        "errorMessage": "'B' must not be empty.",
+        "attemptedValue": false,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": "B",
+          "PropertyValue": false,
+          "PropertyPath": "B"
         },
-        propertyName: x[1],
-        severity: Error,
-        validatorName: ListOfNullableIntValidator
+        "propertyName": "B"
       }
     },
     {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: listArgB,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 473
-        }
+      "message": "'' must not be empty.",
+      "path": [
+        "scalarArgsA"
       ],
-      Extensions: {
-        argumentName: items,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          CollectionIndex: 1,
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: 0
-        },
-        propertyName: x[1],
-        severity: Error,
-        validatorName: ListOfNullableIntValidator
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "a",
+        "validatorName": "IntValidator",
+        "errorCode": "NotEmptyValidator",
+        "errorMessage": "'' must not be empty.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": ""
+        }
       }
     },
     {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: listArgB,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 473
-        }
+      "message": "'' must not be empty.",
+      "path": [
+        "scalarArgsA"
       ],
-      Extensions: {
-        argumentName: items,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          CollectionIndex: 0,
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: 0
-        },
-        propertyName: x[0],
-        severity: Error,
-        validatorName: ListOfNullableIntValidator
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "b",
+        "validatorName": "BoolValidator",
+        "errorCode": "NotEmptyValidator",
+        "errorMessage": "'' must not be empty.",
+        "attemptedValue": false,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": null,
+          "PropertyValue": false,
+          "PropertyPath": ""
+        }
       }
     },
     {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: listArgC,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 497
-        }
+      "message": "'' must not be empty.",
+      "path": [
+        "scalarArgsB"
       ],
-      Extensions: {
-        argumentName: items,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          CollectionIndex: 0,
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: 0
-        },
-        propertyName: x[0],
-        severity: Error,
-        validatorName: ListOfNullableIntValidator
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "a",
+        "validatorName": "IntValidator",
+        "errorCode": "NotEmptyValidator",
+        "errorMessage": "'' must not be empty.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": ""
+        }
       }
     },
     {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: listArgC,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 497
-        }
+      "message": "'' must not be empty.",
+      "path": [
+        "scalarArgsC"
       ],
-      Extensions: {
-        argumentName: items,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          CollectionIndex: 1,
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: 0
-        },
-        propertyName: x[1],
-        severity: Error,
-        validatorName: ListOfNullableIntValidator
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "a",
+        "validatorName": "IntValidator",
+        "errorCode": "NotEmptyValidator",
+        "errorMessage": "'' must not be empty.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": ""
+        }
       }
     },
     {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: listArgD,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 521
-        }
+      "message": "'' must not be empty.",
+      "path": [
+        "scalarArgsD"
       ],
-      Extensions: {
-        argumentName: items,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          CollectionIndex: 0,
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: 0
-        },
-        propertyName: x[0],
-        severity: Error,
-        validatorName: ListOfNullableIntValidator
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "a",
+        "validatorName": "IntValidator",
+        "errorCode": "NotEmptyValidator",
+        "errorMessage": "'' must not be empty.",
+        "attemptedValue": 0,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": null,
+          "PropertyValue": 0,
+          "PropertyPath": ""
+        }
       }
     },
     {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: listArgD,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 521
-        }
+      "message": "'' must not be empty.",
+      "path": [
+        "scalarArgsD"
       ],
-      Extensions: {
-        argumentName: items,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          CollectionIndex: 1,
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: 0
-        },
-        propertyName: x[1],
-        severity: Error,
-        validatorName: ListOfNullableIntValidator
-      }
-    },
-    {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: listOfListArgC,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 545
+      "extensions": {
+        "code": "FairyBread_ValidationError",
+        "argumentName": "b",
+        "validatorName": "BoolValidator",
+        "errorCode": "NotEmptyValidator",
+        "errorMessage": "'' must not be empty.",
+        "attemptedValue": false,
+        "severity": "Error",
+        "formattedMessagePlaceholderValues": {
+          "PropertyName": null,
+          "PropertyValue": false,
+          "PropertyPath": ""
         }
-      ],
-      Extensions: {
-        argumentName: items,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          CollectionIndex: 0,
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: 0
-        },
-        propertyName: x[0][0],
-        severity: Error,
-        validatorName: ListOfListOfNullableIntValidator
-      }
-    },
-    {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: listOfListArgC,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 545
-        }
-      ],
-      Extensions: {
-        argumentName: items,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          CollectionIndex: 1,
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: 0
-        },
-        propertyName: x[0][1],
-        severity: Error,
-        validatorName: ListOfListOfNullableIntValidator
-      }
-    },
-    {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: listOfListArgC,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 545
-        }
-      ],
-      Extensions: {
-        argumentName: items,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          CollectionIndex: 0,
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: 0
-        },
-        propertyName: x[1][0],
-        severity: Error,
-        validatorName: ListOfListOfNullableIntValidator
-      }
-    },
-    {
-      Message: '' must be greater than '0'.,
-      Code: FairyBread_ValidationError,
-      Path: {
-        Name: listOfListArgC,
-        Parent: {
-          IsRoot: true
-        },
-        Length: 1,
-        IsRoot: false
-      },
-      Locations: [
-        {
-          Line: 1,
-          Column: 545
-        }
-      ],
-      Extensions: {
-        argumentName: items,
-        attemptedValue: 0,
-        code: FairyBread_ValidationError,
-        errorCode: GreaterThanValidator,
-        errorMessage: '' must be greater than '0'.,
-        formattedMessagePlaceholderValues: {
-          CollectionIndex: 1,
-          ComparisonProperty: ,
-          ComparisonValue: 0,
-          PropertyName: null,
-          PropertyValue: 0
-        },
-        propertyName: x[1][1],
-        severity: Error,
-        validatorName: ListOfListOfNullableIntValidator
       }
     }
   ],
-  IsDataSet: true
+  "data": null
 }

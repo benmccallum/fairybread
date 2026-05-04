@@ -1,4 +1,4 @@
-﻿namespace FairyBread;
+namespace FairyBread;
 
 /// <summary>
 /// Instructs FairyBread to not run any validators that
@@ -11,7 +11,7 @@ public class DontValidateImplicitlyAttribute : ArgumentDescriptorAttribute
     protected override void OnConfigure(
         IDescriptorContext context,
         IArgumentDescriptor descriptor,
-        ParameterInfo parameter)
+        ParameterInfo? parameter)
     {
         descriptor.DontValidateImplicitly();
     }
@@ -27,9 +27,9 @@ public static class DontValidateImplicitlyArgumentDescriptorExtensions
     public static IArgumentDescriptor DontValidateImplicitly(
         this IArgumentDescriptor descriptor)
     {
-        descriptor.Extend().OnBeforeNaming((completionContext, argDef) =>
+        descriptor.Extend().OnBeforeNaming((completionContext, argConfig) =>
         {
-            argDef.ContextData[WellKnownContextData.DontValidateImplicitly] = true;
+            argConfig.Features.GetOrSet<FairyBreadFieldFeature>().DontValidateImplicitly = true;
         });
 
         return descriptor;
