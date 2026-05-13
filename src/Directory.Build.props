@@ -21,7 +21,7 @@
     <Version>13.0.0</Version>
 
     <FluentValidationVersion>12.1.1</FluentValidationVersion>
-    <HotChocolateVersion>16.0.0</HotChocolateVersion>
+    <HotChocolateVersion>16.0.2</HotChocolateVersion>
 
     <LibraryTargetFrameworks>net8.0; net9.0; net10.0</LibraryTargetFrameworks>
     <TestTargetFrameworks>net8.0; net9.0; net10.0</TestTargetFrameworks>
