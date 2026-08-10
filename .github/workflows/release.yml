@@ -1,0 +1,57 @@
+name: release
+
+# Publishing is tag-triggered only. Pushing to a branch never ships a package.
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  publish:
+    name: publish to nuget.org
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup dotnet
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            9.0.x
+            10.0.x
+
+      - name: Verify tag matches Version
+        run: |
+          set -euo pipefail
+          version=$(grep -oPm1 '(?<=<Version>)[^<]+' src/Directory.Build.props)
+          tag="${GITHUB_REF_NAME#v}"
+          if [ "$version" != "$tag" ]; then
+            echo "Tag '$tag' does not match <Version>$version</Version> in src/Directory.Build.props" >&2
+            exit 1
+          fi
+
+      - name: Run tests
+        run: dotnet test src/ -c Release
+
+      - name: Pack
+        run: dotnet pack src/FairyBread/FairyBread.csproj -c Release -o artifacts -p:ContinuousIntegrationBuild=true
+
+      - name: Push to nuget.org
+        run: >
+          dotnet nuget push "artifacts/*.nupkg"
+          --api-key "${{ secrets.NUGET_API_KEY }}"
+          --source https://api.nuget.org/v3/index.json
+          --skip-duplicate
+
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: >
+          gh release create "$GITHUB_REF_NAME"
+          artifacts/*.nupkg
+          --title "$GITHUB_REF_NAME"
+          --generate-notes
+          ${{ contains(github.ref_name, '-') && '--prerelease' || '' }}

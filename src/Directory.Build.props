@@ -1,27 +1,35 @@
 <Project>
   <PropertyGroup Label="Сommon properties">
     <LangVersion>latest</LangVersion>
-    <PackageProjectUrl>https://github.com/benmccallum/fairybread</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/benmccallum/fairybread</RepositoryUrl>
-    <RepositoryType>git</RepositoryType>
-    <Copyright>Ben McCallum</Copyright>
-    <Authors>Ben McCallum</Authors>
-    <Product>Validation for HotChocolate</Product>
-    <Company>Ben McCallum</Company>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>$(MSBuildProjectName)</AssemblyName>
     <RootNamespace>$(MSBuildProjectName)</RootNamespace>
-    <Nullable>enable</Nullable>
-    <LangVersion>latest</LangVersion>
-    <ImplicitUsings>enable</ImplicitUsings>
 
-    <PackageId>$(MSBuildProjectName)</PackageId>
-    <PackageIconUrl>https://github.com/benmccallum/fairybread/raw/master/logo-400x400.png</PackageIconUrl>
-    <PackageLicenseUrl>https://github.com/benmccallum/fairybread/blob/master/LICENSE</PackageLicenseUrl>
+    <Product>Validation for HotChocolate</Product>
+    <Authors>Ben McCallum, Tirion Tools</Authors>
+    <Company>Tirion Tools</Company>
+    <Copyright>Copyright (c) 2020 Ben McCallum</Copyright>
+
+    <!-- Package id is prefixed; assembly and namespace stay FairyBread so consumer code is unchanged. -->
+    <PackageId>Tirion.$(MSBuildProjectName)</PackageId>
+    <PackageProjectUrl>https://github.com/tirion-tools/fairybread</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/tirion-tools/fairybread</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageIcon>logo-400x400.png</PackageIcon>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>graphql;hotchocolate;validation;fluentvalidation</PackageTags>
 
     <Version>13.1.0</Version>
 
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+
     <FluentValidationVersion>12.1.1</FluentValidationVersion>
-    <HotChocolateVersion>16.1.2</HotChocolateVersion>
+    <HotChocolateVersion>16.6.0</HotChocolateVersion>
 
     <LibraryTargetFrameworks>net8.0; net9.0; net10.0</LibraryTargetFrameworks>
     <TestTargetFrameworks>net8.0; net9.0; net10.0</TestTargetFrameworks>

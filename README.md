@@ -4,21 +4,24 @@
     Input validation for Hot Chocolate.
   </p>
   <p>
-	  <a href="https://github.com/benmccallum/fairybread/releases"><img alt="GitHub release" src="https://img.shields.io/github/release/benmccallum/fairybread.svg"></a>
-	  <a href="https://www.nuget.org/packages/FairyBread"><img alt="Nuget version" src="https://img.shields.io/nuget/v/FairyBread"></a>
-	  <a href="https://www.nuget.org/packages/FairyBread"><img alt="NuGet downloads" src="https://img.shields.io/nuget/dt/FairyBread"></a>	  
-      <a href="https://codecov.io/gh/benmccallum/FairyBread">
-        <img src="https://codecov.io/gh/benmccallum/FairyBread/branch/main/graph/badge.svg?token=HB3O7GR51M"/>
-      </a>    
+	  <a href="https://github.com/tirion-tools/fairybread/releases"><img alt="GitHub release" src="https://img.shields.io/github/release/tirion-tools/fairybread.svg"></a>
+	  <a href="https://www.nuget.org/packages/Tirion.FairyBread"><img alt="Nuget version" src="https://img.shields.io/nuget/v/Tirion.FairyBread"></a>
+	  <a href="https://www.nuget.org/packages/Tirion.FairyBread"><img alt="NuGet downloads" src="https://img.shields.io/nuget/dt/Tirion.FairyBread"></a>
   </p>
 </div>
+
+## About this fork
+
+This is a fork of [benmccallum/fairybread](https://github.com/benmccallum/fairybread), maintained by [Tirion Tools](https://tirion.tools) because upstream no longer publishes packages. It is published as **`Tirion.FairyBread`**. The assembly name and namespace remain `FairyBread`, so switching over is a one-line change to your `PackageReference` – no code changes.
+
+All credit for the original library goes to Ben McCallum. It remains MIT licensed.
 
 ## Getting started
 
 Install a [compatible version](#Compatibility).
 
 ```bash
-dotnet add package FairyBread
+dotnet add package Tirion.FairyBread
 ```
 
 Configure services.
@@ -142,7 +145,8 @@ We strive to match Hot Chocolate's supported .NET target frameworks, though this
 
 | HotChocolate | FluentValidation | FairyBread | FairyBread docs |
 | ------------ | ---------------- | ---------- | --------------- |
-|     v15.0.0 |              v11 |         v12 | right here |
+|     v16.6.0 |              v12 |         v13 (`Tirion.FairyBread`) | right here |
+|     v15.0.0 |              v11 |         v12 | [/main](https://github.com/benmccallum/fairybread/tree/main) branch upstream |
 |     v14.0.0 |              v10 |         v11 | [/v11/main](https://github.com/benmccallum/fairybread/tree/v10/main) branch |
 |     v13.0.0 |              v10 |         v10 | [/v10/main](https://github.com/benmccallum/fairybread/tree/v10/main) branch |
 |     v12.4.0* |              v10 |         v9 | [/v9/main](https://github.com/benmccallum/fairybread/tree/v9/main) branch |
